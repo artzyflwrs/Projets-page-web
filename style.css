@@ -1,0 +1,63 @@
+body{
+    background-color: antiquewhite;
+    text-align: center;
+}
+
+.header img{
+    width: 80%;
+    margin: auto;
+    object-fit: cover;
+    border-radius:30px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+h1{
+    color: rgb(15, 62, 100);
+}
+
+h1:hover{
+    
+}
+
+.Title{
+    background-color: rgb(156, 205, 245);
+    color: rgb(25, 65, 88);
+    border-radius: 30px;
+    margin-top: 20px;
+    width: 80%;
+    margin:auto;
+    padding-top: 10px;
+    border-inline: 10px solid white;
+}
+
+.presentation{
+    background-color: rgb(156, 205, 245);
+    color: rgb(25, 65, 88);
+    border-radius: 30px;
+    margin-top: 20px;
+    width: 80%;
+    margin:auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-inline: 10px solid white;
+}
+
+.boxboutme {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.boxboutme div {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Traits verticaux */
+.boxboutme div:not(:last-child) {
+    border-right: 2px solid white;
+}
